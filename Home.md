@@ -1,7 +1,7 @@
 Welcome to the Learning wiki!
 
 Training Videos
-* https://www.youtube.com/watch?v=V8DidcYmNmU
+* EKS network patterns https://www.youtube.com/watch?v=V8DidcYmNmU
 
 Run through these recursion exercises and solve them in your head using pseudo code  
 * https://dev.to/javinpaul/top-20-recursion-practice-problems-and-exercises-for-programming-interviews-3lne
